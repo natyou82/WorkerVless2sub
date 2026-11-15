@@ -6,7 +6,7 @@ let cfips = [
 
 let cfips_api = [
     "https://bestcf.pages.dev/vps789/top10.txt",
-    "https://bestcf.pages.dev/wetest/ipv4.txt",
+    "https://090227.pages.dev/bestcf?isp=all&ips=20",
     "https://bestcf.pages.dev/tiancheng/mini.txt",
     "https://bestcf.pages.dev/uouin/all.txt"
 ]; // api里的内容格式和{cfips}里相同
