@@ -5,8 +5,7 @@ let cfips = [
 ];
 
 let cfips_api = [
-    "https://ips.gaoji.uk/best_ips.txt",
-    "https://cf.junzhen.qzz.io/best_ips.txt"
+    "https://bestcf.pages.dev/uouin/all.txt"
 ]; // api里的内容格式和{cfips}里相同
 
 // Base64 encoding function
