@@ -5,10 +5,9 @@ let cfips = [
 ];
 
 let cfips_api = [
-    "https://bestcf.pages.dev/vps789/top10.txt",
-    "https://090227.pages.dev/bestcf?isp=all&ips=20",
-    "https://bestcf.pages.dev/tiancheng/mini.txt",
-    "https://bestcf.pages.dev/uouin/all.txt"
+    "https://cf.090227.xyz/ct?ips=8",
+    "https://cf.090227.xyz/cu?ips=8",
+    "https://cf.090227.xyz/cmcc?ips=8"
 ]; // api里的内容格式和{cfips}里相同
 
 // Base64 encoding function
